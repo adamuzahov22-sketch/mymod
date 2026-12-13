@@ -35,14 +35,14 @@ public class ExampleModClient implements ClientModInitializer {
                 "Открыть меню помощника",
                 InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_RIGHT_SHIFT,
-                "Мой Мод-Помощник"
+                KeyMapping.Category.MISC
         ));
 
         zoomHoldKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 "Быстрый Zoom (удерживать)",
                 InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_C,
-                "Мой Мод-Помощник"
+                KeyMapping.Category.MISC
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
